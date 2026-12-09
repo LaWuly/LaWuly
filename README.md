@@ -44,28 +44,6 @@ I also explore AI-assisted development as part of my workflow, from prototyping 
 
 ---
 
-## Personal Projects
-
-### LoreAtlas
-
-![Status](https://img.shields.io/badge/Status-In_development-D4A373?style=flat-square)
-![Repository](https://img.shields.io/badge/Repository-Private-555555?style=flat-square)
-
-An interactive map editor and worldbuilding platform designed to bring fictional worlds to life.
-
-`React` · `TypeScript` · `Interactive Mapping` · `Worldbuilding`
-
-### isBrewed()
-
-![Status](https://img.shields.io/badge/Status-In_development-D4A373?style=flat-square)
-![Repository](https://img.shields.io/badge/Repository-Private-555555?style=flat-square)
-
-An educational web platform for learning Java through structured lessons, interactive exercises and progress tracking.
-
-`EdTech` · `Interactive Learning` · `Web Development`
-
----
-
 ## Areas of Interest
 
 - Frontend development
