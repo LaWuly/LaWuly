@@ -81,7 +81,3 @@ An educational web platform for learning Java through structured lessons, intera
 I'm passionate about worldbuilding, creative writing, digital art, tabletop RPGs and interactive storytelling.
 
 I particularly enjoy exploring how creativity, logic and technology can work together.
-
----
-
-**Languages:** Italian (Native) · English (B2+/C1)
